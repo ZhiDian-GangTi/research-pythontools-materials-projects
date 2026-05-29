@@ -7,10 +7,10 @@
 
 ## 仓库结构
 
-- `scientific-analysis-scripts/`
+- `analysis-workflows/`
   以脚本为主的科研分析项目，主要包括绘图、拟合、光谱分析、结构转换和文献处理相关工具。
-- `desktop-research-projects/`
-  原本分散在桌面或临时工作目录中的科研项目，现已做过一轮公开发布前整理。
+- `research-case-studies/`
+  按案例型研究流程组织的小中型项目目录，已经做过一轮公开发布前整理。
 
 ## 内容范围
 
@@ -26,7 +26,7 @@
 
 ## 包含的项目
 
-### scientific-analysis-scripts
+### analysis-workflows
 
 - `analysis`：以 Raman 为主的分析、候选表构建、重匹配和对比绘图脚本。
 - `elements-raman`：元素/硫属化物 Raman 文本数据及少量说明材料。
@@ -42,7 +42,7 @@
 - `endnote-vectorize`：EndNote 文献向量化和增量索引脚本。
 - `exponential-decay-fit`：一个小型指数衰减拟合脚本。
 
-### desktop-research-projects
+### research-case-studies
 
 - `zhao-paper-small`：面向论文出图的小项目，含 XRD、Raman、EDX 和生长时间图脚本。
 - `non-linear-desktop`：桌面版非线性输运分析和时间序列处理脚本。
@@ -54,12 +54,12 @@
 
 如果你第一次浏览这个仓库，建议先看下面这些代表性脚本：
 
-- `scientific-analysis-scripts/xrd-fwhm/xrd_fwhm_analysis.py`
-- `scientific-analysis-scripts/analysis/peak_first_raman_analysis.py`
-- `scientific-analysis-scripts/band-dos/plot_band_dos.py`
-- `scientific-analysis-scripts/structure-html-tools/scripts/cif_to_html.py`
-- `desktop-research-projects/zhao-paper-small/2b-raman/plot_raman.py`
-- `desktop-research-projects/zy-neb/设计POSCAR/prepare_for_neb.py`
+- `analysis-workflows/xrd-fwhm/xrd_fwhm_analysis.py`
+- `analysis-workflows/analysis/peak_first_raman_analysis.py`
+- `analysis-workflows/band-dos/plot_band_dos.py`
+- `analysis-workflows/structure-html-tools/scripts/cif_to_html.py`
+- `research-case-studies/zhao-paper-small/2b-raman/plot_raman.py`
+- `research-case-studies/zy-neb/设计POSCAR/prepare_for_neb.py`
 
 ## 整理原则
 

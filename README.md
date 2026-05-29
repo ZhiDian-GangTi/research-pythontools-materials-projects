@@ -7,10 +7,10 @@ It is organized as a code-first release rather than a full archival backup of al
 
 ## Repository Structure
 
-- `scientific-analysis-scripts/`
+- `analysis-workflows/`
   Script-first projects for plotting, fitting, spectroscopy analysis, structure conversion, and literature-related utilities.
-- `desktop-research-projects/`
-  Research projects that originally lived on the desktop or in temporary working folders, then were cleaned up for publication.
+- `research-case-studies/`
+  Small-to-medium research project folders organized as case-oriented workflows and cleaned up for publication.
 
 ## Scope
 
@@ -26,7 +26,7 @@ The repository mainly covers:
 
 ## Included Projects
 
-### scientific-analysis-scripts
+### analysis-workflows
 
 - `analysis`: Raman-focused analysis, candidate-table building, rematching, and comparison plotting scripts.
 - `elements-raman`: element and chalcogen Raman text data plus lightweight supporting notes.
@@ -42,7 +42,7 @@ The repository mainly covers:
 - `endnote-vectorize`: EndNote-related vectorization and incremental indexing scripts.
 - `exponential-decay-fit`: a compact exponential fitting script.
 
-### desktop-research-projects
+### research-case-studies
 
 - `zhao-paper-small`: paper-oriented XRD, Raman, EDX, and growth-time figure scripts.
 - `non-linear-desktop`: desktop nonlinear transport analysis with timestamp-series utilities.
@@ -54,12 +54,12 @@ The repository mainly covers:
 
 If you are browsing this repository for the first time, these are the most representative starting files:
 
-- `scientific-analysis-scripts/xrd-fwhm/xrd_fwhm_analysis.py`
-- `scientific-analysis-scripts/analysis/peak_first_raman_analysis.py`
-- `scientific-analysis-scripts/band-dos/plot_band_dos.py`
-- `scientific-analysis-scripts/structure-html-tools/scripts/cif_to_html.py`
-- `desktop-research-projects/zhao-paper-small/2b-raman/plot_raman.py`
-- `desktop-research-projects/zy-neb/设计POSCAR/prepare_for_neb.py`
+- `analysis-workflows/xrd-fwhm/xrd_fwhm_analysis.py`
+- `analysis-workflows/analysis/peak_first_raman_analysis.py`
+- `analysis-workflows/band-dos/plot_band_dos.py`
+- `analysis-workflows/structure-html-tools/scripts/cif_to_html.py`
+- `research-case-studies/zhao-paper-small/2b-raman/plot_raman.py`
+- `research-case-studies/zy-neb/设计POSCAR/prepare_for_neb.py`
 
 ## Curation Policy
 
