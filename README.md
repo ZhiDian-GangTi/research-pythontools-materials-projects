@@ -14,27 +14,38 @@ It is organized as a code-first release rather than a full archival backup of al
 
 ### scientific-analysis-scripts
 
-- `analysis`
-- `elements-raman`
-- `edx-plot`
-- `xrd-fwhm`
-- `band-dos`
-- `cohp-plots`
-- `non-linear-analysis`
-- `cif-to-html`
-- `xdatcar-to-html`
-- `structure-html-tools`
-- `movable-vesta`
-- `endnote-vectorize`
-- `exponential-decay-fit`
+- `analysis`: Raman-focused analysis, candidate-table building, rematching, and comparison plotting scripts.
+- `elements-raman`: element and chalcogen Raman text data plus lightweight supporting notes.
+- `edx-plot`: EDX plotting script with a small YAML config.
+- `xrd-fwhm`: XRD peak fitting and FWHM analysis scripts.
+- `band-dos`: band structure and DOS plotting utilities.
+- `cohp-plots`: COHP comparison plotting script.
+- `non-linear-analysis`: nonlinear transport plateau summarization and pair plotting scripts.
+- `cif-to-html`: convert CIF / structure-style inputs to browser-viewable HTML.
+- `xdatcar-to-html`: convert XDATCAR trajectories to HTML visualization.
+- `structure-html-tools`: more complete structure-to-HTML utilities with vendor assets and docs.
+- `movable-vesta`: structure manipulation helpers around VESTA-style workflows.
+- `endnote-vectorize`: EndNote-related vectorization and incremental indexing scripts.
+- `exponential-decay-fit`: a compact exponential fitting script.
 
 ### desktop-research-projects
 
-- `zhao-paper-small`
-- `non-linear-desktop`
-- `zy-neb`
-- `band-desktop`
-- `pdf2ppt-tool`
+- `zhao-paper-small`: paper-oriented XRD, Raman, EDX, and growth-time figure scripts.
+- `non-linear-desktop`: desktop nonlinear transport analysis with timestamp-series utilities.
+- `zy-neb`: NEB / POSCAR preparation helpers and related small workflow scripts.
+- `band-desktop`: simple VASP band / DOS post-processing scripts kept from a desktop workflow.
+- `pdf2ppt-tool`: a single-purpose PDF-to-PPT helper script.
+
+## Suggested Entry Points
+
+If you are browsing this repository for the first time, these are the most representative starting files:
+
+- `scientific-analysis-scripts/xrd-fwhm/xrd_fwhm_analysis.py`
+- `scientific-analysis-scripts/analysis/peak_first_raman_analysis.py`
+- `scientific-analysis-scripts/band-dos/plot_band_dos.py`
+- `scientific-analysis-scripts/structure-html-tools/scripts/cif_to_html.py`
+- `desktop-research-projects/zhao-paper-small/2b-raman/plot_raman.py`
+- `desktop-research-projects/zy-neb/设计POSCAR/prepare_for_neb.py`
 
 ## Curation Policy
 

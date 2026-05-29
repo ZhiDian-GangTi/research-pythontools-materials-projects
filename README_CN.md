@@ -14,27 +14,38 @@
 
 ### scientific-analysis-scripts
 
-- `analysis`
-- `elements-raman`
-- `edx-plot`
-- `xrd-fwhm`
-- `band-dos`
-- `cohp-plots`
-- `non-linear-analysis`
-- `cif-to-html`
-- `xdatcar-to-html`
-- `structure-html-tools`
-- `movable-vesta`
-- `endnote-vectorize`
-- `exponential-decay-fit`
+- `analysis`：以 Raman 为主的分析、候选表构建、重匹配和对比绘图脚本。
+- `elements-raman`：元素/硫属化物 Raman 文本数据及少量说明材料。
+- `edx-plot`：带简单 YAML 配置的 EDX 绘图脚本。
+- `xrd-fwhm`：XRD 峰拟合与半峰宽分析脚本。
+- `band-dos`：能带与态密度绘图工具。
+- `cohp-plots`：COHP 对比绘图脚本。
+- `non-linear-analysis`：非线性输运平台区汇总和成对绘图脚本。
+- `cif-to-html`：把 CIF 或结构文件转成浏览器可查看的 HTML。
+- `xdatcar-to-html`：把 XDATCAR 轨迹转成 HTML 可视化。
+- `structure-html-tools`：更完整的结构转 HTML 工具集，带依赖文件和说明。
+- `movable-vesta`：围绕 VESTA 工作流的结构处理辅助脚本。
+- `endnote-vectorize`：EndNote 文献向量化和增量索引脚本。
+- `exponential-decay-fit`：一个小型指数衰减拟合脚本。
 
 ### desktop-research-projects
 
-- `zhao-paper-small`
-- `non-linear-desktop`
-- `zy-neb`
-- `band-desktop`
-- `pdf2ppt-tool`
+- `zhao-paper-small`：面向论文出图的小项目，含 XRD、Raman、EDX 和生长时间图脚本。
+- `non-linear-desktop`：桌面版非线性输运分析和时间序列处理脚本。
+- `zy-neb`：NEB / POSCAR 准备和相关小型流程脚本。
+- `band-desktop`：从桌面工作流保留下来的简单 VASP 能带 / DOS 后处理脚本。
+- `pdf2ppt-tool`：单用途 PDF 转 PPT 辅助脚本。
+
+## 建议优先查看的入口文件
+
+如果你第一次浏览这个仓库，建议先看下面这些代表性脚本：
+
+- `scientific-analysis-scripts/xrd-fwhm/xrd_fwhm_analysis.py`
+- `scientific-analysis-scripts/analysis/peak_first_raman_analysis.py`
+- `scientific-analysis-scripts/band-dos/plot_band_dos.py`
+- `scientific-analysis-scripts/structure-html-tools/scripts/cif_to_html.py`
+- `desktop-research-projects/zhao-paper-small/2b-raman/plot_raman.py`
+- `desktop-research-projects/zy-neb/设计POSCAR/prepare_for_neb.py`
 
 ## 整理原则
 
