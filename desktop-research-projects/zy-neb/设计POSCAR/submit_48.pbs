@@ -1,0 +1,22 @@
+#!/bin/bash
+#PBS -N sizri_abacus
+#PBS -q batch
+#PBS -l nodes=1:ppn=48
+#PBS -l walltime=168:00:00
+#PBS -j oe
+#PBS -V
+
+set -e
+cd "$PBS_O_WORKDIR"
+
+source /home/customer/miniconda3/etc/profile.d/conda.sh
+conda activate abacus-build
+
+export OMP_NUM_THREADS=48
+export OMP_PLACES=cores
+export OMP_PROC_BIND=close
+export OMP_STACKSIZE=512M
+
+ABACUS_BIN=/home/customer/zy/codex/abacus-develop-3.9.0.18/build_conda_nompi_openblas/abacus_pw_serial
+
+"$ABACUS_BIN" > abacus.out 2>&1

@@ -1,0 +1,7 @@
+interface:
+  display_name: "EndNote Vectorize"
+  short_description: "Build local vector stores from EndNote exports and PDFs."
+  default_prompt: "Use $endnote-vectorize to detect an EndNote export and build local metadata and full-text vector stores."
+
+policy:
+  allow_implicit_invocation: true

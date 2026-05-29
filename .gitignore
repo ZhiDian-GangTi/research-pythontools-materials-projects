@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editors
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Generic outputs
+outputs/
+renders/
+dist/
+build/
+*.log
+
+# Large or generated office / figure artifacts
+*.png
+*.pdf
+*.pptx
+*.docx
+*.zip
+*.opju

@@ -1,0 +1,7 @@
+target_peak_deg = 12.86517
+fit_center_deg = 12.872065
+fwhm_deg = 0.045247
+left_half_max_deg = 12.849442
+right_half_max_deg = 12.894689
+half_height_intensity = 2172.070
+background_at_center = 338.757

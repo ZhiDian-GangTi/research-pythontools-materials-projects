@@ -1,0 +1,23 @@
+#!/bin/bash
+
+#PBS -N vasp-6.2
+#PBS -l nodes=1:ppn=20
+#PBS -q short
+#PBS -j oe
+##################################
+export PATH=/opt/anaconda/anaconda3/bin:$PATH
+
+source /opt/intel/compilers_and_libraries_2019/linux/bin/compilervars.sh intel64
+source /opt/intel/compilers_and_libraries_2019/linux/mkl/bin/mklvars.sh intel64
+source /opt/intel/compilers_and_libraries_2019/linux/mpi/intel64/bin/mpivars.sh intel64
+
+cd $PBS_O_WORKDIR
+ulimit -s 102400
+NP=`cat $PBS_NODEFILE | wc -l`
+##################################
+
+mpirun -np $NP /opt/vasp/6.2.1/intel19/vasp_std_relax_xy >& output
+#ee=`awk 'END{print $5}' OSZICAR`
+#echo $file $ee >> $log
+
+

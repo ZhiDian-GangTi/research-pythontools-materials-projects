@@ -1,0 +1,243 @@
+{
+  // =========================
+  //  Band + DOS 参数配置文件
+  // =========================
+  //
+  // 优先级说明：
+  // 1. 命令行参数
+  // 2. 当前文件 band_dos_config.jsonc
+  // 3. 旧版 band_dos_config.json
+  // 4. 脚本内部默认值
+  // 5. 自动识别
+  //
+  // 常用修改方法：
+  // - 想截取 band 某一段路径：改 axes.band_xlim
+  // - 想改显示能量范围：改 axes.energy_window 或 axes.band_ylim / axes.dos_ylim
+  // - 想改 DOS 左右宽度：改 axes.dos_xlim
+  // - 想改线宽、线型：改 styles 下面对应小节
+  // - 想改字体：改 fonts
+  // - 想改图例和文字位置：改 labels
+
+  // 费米能。脚本会把所有能量统一减去这个值。
+  "fermi": 0.0,
+
+  "figure": {
+    // 图片尺寸，单位是英寸
+    "figsize": [6.6, 6.6],
+
+    // png 等位图的分辨率
+    "dpi": 500,
+
+    // 输出格式，可选 png / pdf / svg 等
+    "formats": ["png", "pdf"],
+
+    // 输出文件名前缀
+    "basename": "band_dos",
+
+    // 是否弹出绘图窗口
+    "show": false,
+
+    // 总标题；不需要就写 null
+    "title": null,
+
+    // 总标题纵向位置
+    "title_y": 1.01
+  },
+
+  "layout": {
+    // band 面板宽度比例
+    "band_ratio": 2.5,
+
+    // DOS 面板宽度比例
+    "dos_ratio": 1.6,
+
+    // 两个面板之间的空隙。0.0 表示尽量无缝拼接
+    "panel_gap": 0.0,
+
+    // band 和 DOS 是否共用同一套纵坐标范围
+    "share_y": true,
+
+    // 是否视觉上共用中间那根分界轴
+    "share_center_axis": true
+  },
+
+  "axes": {
+    // band 横坐标范围：[起点, 终点]
+    // 写 null 表示自动使用整条 band 路径
+    // 你现在如果想只画中间这一段，就直接改这里
+    "band_xlim": [1.067, 3.197],
+
+    // band 纵坐标范围。null 表示自动或跟随 energy_window
+    "band_ylim": null,
+
+    // DOS 横坐标范围。null 表示自动根据数据确定
+    // 例如可改成 [-12.0, 12.0]
+    "dos_xlim": null,
+
+    // DOS 纵坐标范围。null 表示自动或跟随 energy_window
+    "dos_ylim": null,
+
+    // band 和 DOS 的公共能量窗口
+    // 如果 share_y = true，最常改这个就够用了
+    "energy_window": [-6.0, 6.0],
+
+    // 当 dos_xlim = null 时，自动范围会乘上这个裕量系数
+    "dos_margin_ratio": 1.08,
+
+    // k 点标签放在 top 或 bottom
+    "klabels_position": "top",
+
+    // k 点标签与坐标轴的距离
+    "klabel_pad": 4.0,
+
+    // 如果没有 KLABLES/KLABELS 且没有手动标签，是否显示数值坐标
+    "show_numeric_klabels_when_missing": true
+  },
+
+  "fonts": {
+    // 全局字体
+    // 常见可选：DejaVu Serif, Times New Roman, Arial
+    "family": "DejaVu Serif",
+
+    // 数学符号字体风格
+    "mathtext_fontset": "dejavuserif",
+
+    // 坐标轴标题字号
+    "axes_label_size": 12,
+
+    // 刻度字号
+    "tick_label_size": 10,
+
+    // 图例和文字字号
+    "legend_size": 10,
+
+    // 总标题字号
+    "title_size": 13
+  },
+
+  "styles": {
+    "spin_up": {
+      // 自旋向上能带颜色
+      "color": "#244c7c",
+      // 线宽
+      "linewidth": 1.05,
+      // 线型："-"、"--"、":"、"-."
+      "linestyle": "-",
+      // 透明度
+      "alpha": 0.98
+    },
+
+    "spin_down": {
+      // 自旋向下能带颜色
+      "color": "#b03a2e",
+      "linewidth": 1.0,
+      "linestyle": "--",
+      "alpha": 0.95,
+      // 虚线节奏，越大越稀疏
+      "dash_pattern": [5.0, 2.6]
+    },
+
+    "tdos": {
+      // 总 DOS 曲线
+      "color": "#111111",
+      "linewidth": 1.5,
+      "linestyle": "-",
+      "alpha": 1.0,
+      // 背景填充颜色与透明度
+      "fill_color": "0.88",
+      "fill_alpha": 0.55
+    },
+
+    "pdos": {
+      // 分波 DOS 会自动分配颜色，这里主要控制线宽和线型
+      "linewidth": 1.2,
+      "linestyle": "-",
+      "alpha": 0.98
+    },
+
+    "fermi_line": {
+      // 费米能级虚线
+      "color": "0.25",
+      "linewidth": 1.0,
+      "linestyle": "--",
+      "dash_pattern": [5.0, 3.0]
+    },
+
+    "kline": {
+      // band 图里的高对称点分界线
+      "color": "0.82",
+      "linewidth": 0.9,
+      "linestyle": "-"
+    },
+
+    "dos_zero_line": {
+      // DOS 中间的 0 轴
+      "color": "0.55",
+      "linewidth": 0.9,
+      "linestyle": "-"
+    },
+
+    "center_axis": {
+      // band 和 DOS 之间共享的中间分界轴
+      "color": "0.15",
+      "linewidth": 1.1
+    },
+
+    "axes": {
+      // 整体边框线宽
+      "linewidth": 1.1
+    }
+  },
+
+  "labels": {
+    // y 轴标题
+    "energy": "Energy (eV)",
+
+    // band 面板 x 轴标题
+    "band": "k-path",
+
+    // DOS 面板 x 轴标题
+    "dos": "DOS (states/eV)",
+
+    // 手动指定 k 点标签。
+    // 如果你不想用 KLABLES/KLABELS，可以在这里直接写：
+    // ["Γ", "X", "S", "Y", "Γ", "Z", "U", "R", "T", "Z|X", "U|Y", "T|S", "R"]
+    // 不需要时写 null
+    "manual_klabels": null,
+
+    "band_legend": {
+      // 是否显示 band 图例
+      "enabled": true,
+      // 图例位置
+      "loc": "upper left",
+      // 精确锚点；null 表示只使用 loc
+      "anchor": [0.0, 0.65]
+    },
+
+    "dos_legend": {
+      // 是否显示 DOS 图例
+      "enabled": true,
+      "loc": "center right",
+      "anchor": [1.0, 0.55]
+    },
+
+    "spin_up_text": {
+      // DOS 面板里“Spin up”文字
+      "enabled": true,
+      "text": "Spin up",
+      // 位置是按坐标轴相对比例写的：[x, y]
+      "position": [0.94, 0.98],
+      "ha": "right",
+      "va": "top"
+    },
+
+    "spin_down_text": {
+      // DOS 面板里“Spin down”文字
+      "enabled": true,
+      "text": "Spin down",
+      "position": [0.06, 0.98],
+      "ha": "left",
+      "va": "top"
+    }
+  }
+}

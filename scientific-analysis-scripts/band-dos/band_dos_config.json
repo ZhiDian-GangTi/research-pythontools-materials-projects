@@ -1,0 +1,119 @@
+{
+  "fermi": 0.0,
+  "figure": {
+    "figsize": [10.6, 6.6],
+    "dpi": 500,
+    "formats": ["png", "pdf"],
+    "basename": "band_dos",
+    "show": false,
+    "title": null,
+    "title_y": 1.01
+  },
+  "layout": {
+    "band_ratio": 3.8,
+    "dos_ratio": 1.6,
+    "panel_gap": 0.0,
+    "share_y": true,
+    "share_center_axis": true
+  },
+  "axes": {
+    "band_xlim": [1.852, 3.197],
+    "band_ylim": null,
+    "dos_xlim": null,
+    "dos_ylim": null,
+    "energy_window": [-6.0, 6.0],
+    "dos_margin_ratio": 1.08,
+    "klabels_position": "top",
+    "klabel_pad": 4.0,
+    "show_numeric_klabels_when_missing": true
+  },
+  "fonts": {
+    "family": "DejaVu Serif",
+    "mathtext_fontset": "dejavuserif",
+    "axes_label_size": 12,
+    "tick_label_size": 10,
+    "legend_size": 10,
+    "title_size": 13
+  },
+  "styles": {
+    "spin_up": {
+      "color": "#244c7c",
+      "linewidth": 1.05,
+      "linestyle": "-",
+      "alpha": 0.98
+    },
+    "spin_down": {
+      "color": "#b03a2e",
+      "linewidth": 1.0,
+      "linestyle": "--",
+      "alpha": 0.95,
+      "dash_pattern": [5.0, 2.6]
+    },
+    "tdos": {
+      "color": "#111111",
+      "linewidth": 1.5,
+      "linestyle": "-",
+      "alpha": 1.0,
+      "fill_color": "0.88",
+      "fill_alpha": 0.55
+    },
+    "pdos": {
+      "linewidth": 1.2,
+      "linestyle": "-",
+      "alpha": 0.98
+    },
+    "fermi_line": {
+      "color": "0.25",
+      "linewidth": 1.0,
+      "linestyle": "--",
+      "dash_pattern": [5.0, 3.0]
+    },
+    "kline": {
+      "color": "0.82",
+      "linewidth": 0.9,
+      "linestyle": "-"
+    },
+    "dos_zero_line": {
+      "color": "0.55",
+      "linewidth": 0.9,
+      "linestyle": "-"
+    },
+    "center_axis": {
+      "color": "0.15",
+      "linewidth": 1.1
+    },
+    "axes": {
+      "linewidth": 1.1
+    }
+  },
+  "labels": {
+    "energy": "Energy (eV)",
+    "band": "k-path",
+    "dos": "DOS (states/eV)",
+    "manual_klabels": null,
+    "band_legend": {
+      "enabled": true,
+      "loc": "upper left",
+      "anchor": null
+    },
+    "dos_legend": {
+      "enabled": true,
+      "loc": "center right",
+      "anchor": [1.0, 0.5]
+    },
+    "spin_up_text": {
+      "enabled": true,
+      "text": "Spin up",
+      "position": [0.94, 0.98],
+      "ha": "right",
+      "va": "top"
+    },
+    "spin_down_text": {
+      "enabled": true,
+      "text": "Spin down",
+      "position": [0.06, 0.98],
+      "ha": "left",
+      "va": "top"
+    }
+  }
+}

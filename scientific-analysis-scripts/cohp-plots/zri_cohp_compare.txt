@@ -1,0 +1,18 @@
+[free ZrI4]
+ 1  Zr1-I2           2.6920 A  ICOHP(EF) = -7.41071
+ 2  Zr1-I3           2.6913 A  ICOHP(EF) = -7.41663
+ 3  Zr1-I4           2.6917 A  ICOHP(EF) = -7.41443
+ 4  Zr1-I5           2.6921 A  ICOHP(EF) = -7.41120
+Weakest bond: Zr1-I2 (2.6920 A)
+
+[ad-lob]
+ 1  Zr397-I398       2.7349 A  ICOHP(EF) = -7.09421
+ 2  Zr397-I399       2.7503 A  ICOHP(EF) = -6.94881
+ 3  Zr397-I400       3.2838 A  ICOHP(EF) = -3.01775
+ 4  Zr397-I401       2.7968 A  ICOHP(EF) = -6.55170
+Weakest bond: Zr397-I400 (3.2838 A)
+
+Comparison
+free ZrI4 average ICOHP(EF) = -7.41324
+ad-lob weakest bond = Zr397-I400, ICOHP(EF) = -3.01775
+Note: plots are rendered as -COHP / -ICOHP so bonding states appear on the positive x-axis.
